@@ -1,0 +1,59 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story 💕</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#future">Future</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>✨ Me & You ✨</h1>
+    <p>Forever and always.</p>
+  </section>
+
+  <!-- Our Story -->
+  <section id="story">
+    <h2>💌 Our Story</h2>
+    <p>
+      We met on [date]… and since then, every day has been an adventure.
+      Here’s a little journey through our love story. ❤️
+    </p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>📸 Memories</h2>
+    <div class="gallery">
+      <img src="images/photo1.jpg" alt="Us 1">
+      <img src="images/photo2.jpg" alt="Us 2">
+      <img src="images/photo3.jpg" alt="Us 3">
+    </div>
+  </section>
+
+  <!-- Future Plans -->
+  <section id="future">
+    <h2>🌍 Our Future</h2>
+    <ul>
+      <li>Travel to Paris 🗼</li>
+      <li>Adopt a pet 🐾</li>
+      <li>Watch sunsets together 🌅</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ for us</p>
+  </footer>
+</body>
+</html>
